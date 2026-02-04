@@ -1,0 +1,9 @@
+# DFS Configuration
+namenode.host=localhost
+namenode.port=9000
+
+heartbeat.interval.ms=5000
+heartbeat.timeout.ms=15000
+
+replication.factor=2
+block.size=4
